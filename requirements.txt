@@ -1,0 +1,13 @@
+flask
+flask-socketio
+eventlet
+websocket-client
+requests
+pandas
+numpy
+colorama
+python-dotenv
+aiohttp
+httpx
+websockets
+pyquotex
