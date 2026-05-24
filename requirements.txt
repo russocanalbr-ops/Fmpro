@@ -3,11 +3,9 @@ flask-socketio
 eventlet
 websocket-client
 requests
-pandas
-numpy
 colorama
 python-dotenv
 aiohttp
 httpx
 websockets
-pyquotex
+git+https://github.com/cleitonleonel/pyquotex.git@5e85fcb6bb378681f73b7df34e9caa7d0e6298d7
